@@ -32,7 +32,7 @@ An end-to-end AI/ML command & triage platform designed for disaster response ope
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend**: React, Vite, Tailwind CSS, Leaflet (`react-leaflet`), `react-globe.gl`, Three.js, Recharts, Lucide Icons
 - **Backend**: Python FastAPI, Uvicorn, OpenCV, Ultralytics YOLOv8, ByteTrack, Scikit-Learn (DBSCAN), Google Generative AI SDK (`google-generativeai`)
